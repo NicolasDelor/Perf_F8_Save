@@ -16,15 +16,7 @@ const COMPTES = {
 } as const;
 
 const ASSURES = [
-    { nir: '1550249007066', nom: 'ANDIVEAU', selecteurNom: 'cell', compte: 'A' },
-    { nir: '2540602173246', nom: 'TARDIEUX', selecteurNom: 'cell', compte: 'B' },
-    { nir: '2570186165022', nom: 'LAURIER', selecteurNom: 'cell', compte: 'A' },
-    { nir: '2820174243054', nom: 'JOUAJOUA', selecteurNom: 'cell', compte: 'B' },
-    { nir: '1780113055835', nom: 'BRUGEROLLE', selecteurNom: 'row', compte: 'A' },
-    { nir: '2560322162081', nom: 'LE BECHEC', selecteurNom: 'cell', compte: 'B' },
-    { nir: '2250399216166', nom: 'JULIA', selecteurNom: 'cell', compte: 'A' },
-    { nir: '1471159122004', nom: 'BOISSIER', selecteurNom: 'cell', compte: 'B' },
-    { nir: '2440247065004', nom: 'JEAN', selecteurNom: 'cell', compte: 'A' },
+
 ] as const;
 
 type CleCompte = keyof typeof COMPTES;
